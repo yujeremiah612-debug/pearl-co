@@ -1,0 +1,6 @@
+{
+  "name": "Pearl Luxe & Co.",
+  "description": "A high-end artisanal nail sanctuary and spa, delivering bespoke rituals and sophisticated beauty refinement for the modern aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Montserrat:wght@100;200;300;400;500;600;700&display=swap');
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Montserrat", sans-serif;
+  
+  --color-pearl-white: #FAF9F6;
+  --color-pearl-beige: #EAE8E2;
+  --color-pearl-nude: #F8E8E8;
+  --color-pearl-blush: #C9A6A6;
+  --color-pearl-gold: #D4AF37;
+  --color-pearl-ink: #2D2926;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-pearl-white text-pearl-ink antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+.serif-italic {
+  font-family: var(--font-serif);
+  font-style: italic;
+}
+
+.luxury-underline {
+  @apply relative inline-block;
+}
+
+.luxury-underline::after {
+  content: '';
+  @apply absolute bottom-0 left-0 w-0 h-[1px] bg-pearl-gold transition-all duration-300;
+}
+
+.luxury-underline:hover::after {
+  @apply w-full;
+}
+
+@layer utilities {
+  .tracking-atelier {
+    letter-spacing: 0.5em;
+  }
+  .tracking-ritual {
+    letter-spacing: 0.3em;
+  }
+}
